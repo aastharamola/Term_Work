@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Case Converter</title>
+
+<script>
+function changeCase() {
+    let str = document.getElementById("inputText").value;
+    let result = "";
+
+    for (let i = 0; i < str.length; i++) {
+        let ch = str[i];
+
+        if (ch === ch.toUpperCase())
+            result += ch.toLowerCase();
+        else
+            result += ch.toUpperCase();
+    }
+
+    document.getElementById("outputText").value = result;
+}
+</script>
+
+</head>
+
+<body>
+
+<h3>Case Converter</h3>
+
+Enter String:<br>
+<input type="text" id="inputText">
+
+<br><br>
+
+<button onclick="changeCase()">Convert Case</button>
+
+<br><br>
+
+Output:<br>
+<input type="text" id="outputText">
+
+</body>
+</html>

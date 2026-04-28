@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Term Work | Full Stack Development</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="landing">
+
+        <div class="page-header">
+            <h2>Term Work</h2>
+            <span>PCS 693 – Full Stack Web Development</span>
+        </div>
+
+        <div class="profile-box">
+            <img src="aastha.jpg" alt="Aastha Ramola" class="profile-photo">
+            <div class="profile-info">
+                <h1>Aastha Ramola</h1>
+                <p>Student · Graphic Era Hill University, Dehradun</p>
+                <table class="info-table">
+                    <tr>
+                        <td>Class Roll No</td>
+                        <td>01</td>
+                    </tr>
+                    <tr>
+                        <td>University Roll No</td>
+                        <td>2318120</td>
+                    </tr>
+                    <tr>
+                        <td>Section</td>
+                        <td>F1</td>
+                    </tr>
+                    <tr>
+                        <td>Subject</td>
+                        <td>PCS 693</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <p class="choose-label">Select a subject to view programs:</p>
+
+        <div class="subject-cards">
+
+            <div class="subject-card" data-subject="html" data-first="html programs/Q1.HTML"
+                data-title="Q1: Text Formatting Tags">
+                <h3>HTML</h3>
+                <p class="count">9 Programs</p>
+                <ul>
+                    <li>Text Formatting Tags</li>
+                    <li>Tables &amp; Forms</li>
+                    <li>Image Maps</li>
+                    <li>Semantic Tags</li>
+                    <li>Lists</li>
+                </ul>
+                <button>Open &rarr;</button>
+            </div>
+
+            <div class="subject-card" data-subject="css" data-first="css programs/Q1.html"
+                data-title="Q1: Hyperlink Styling">
+                <h3>CSS</h3>
+                <p class="count">9 Programs</p>
+                <ul>
+                    <li>Hyperlink Styling</li>
+                    <li>Shadows &amp; Borders</li>
+                    <li>Transitions</li>
+                    <li>Layouts</li>
+                    <li>Backgrounds</li>
+                </ul>
+                <button>Open &rarr;</button>
+            </div>
+
+            <div class="subject-card" data-subject="js" data-first="js programs/Q1.html"
+                data-title="Q1: Validate Credit Card">
+                <h3>JavaScript</h3>
+                <p class="count">11 Programs</p>
+                <ul>
+                    <li>Form Validation</li>
+                    <li>Calculator</li>
+                    <li>Running Clock</li>
+                    <li>DOM Manipulation</li>
+                    <li>Case Converter</li>
+                </ul>
+                <button>Open &rarr;</button>
+            </div>
+
+            <div class="subject-card" data-subject="php" data-first="php programs/Q1.html"
+                data-title="Q1: Session Management">
+                <h3>PHP</h3>
+                <p class="count">7 Programs</p>
+                <ul>
+                    <li>Session Management</li>
+                    <li>Cookies</li>
+                    <li>MySQL CRUD</li>
+                    <li>Login Auth</li>
+                    <li>Employee Records</li>
+                </ul>
+                <button>Open &rarr;</button>
+            </div>
+
+            <div class="subject-card" data-subject="react" data-first="react program/Q1.html"
+                data-title="Q1: Greeting Component">
+                <h3>React</h3>
+                <p class="count">6 Programs</p>
+                <ul>
+                    <li>Greeting Component</li>
+                    <li>Class Counter</li>
+                    <li>useState Hook</li>
+                    <li>Live Clock</li>
+                    <li>Simple Router</li>
+                </ul>
+                <button>Open &rarr;</button>
+            </div>
+
+        </div>
+
+        <p class="footer-note">Total: 42 programs &nbsp;|&nbsp; Session: 2025–26</p>
+
+    </section>
+
+    <section id="dashboard" class="hidden">
+
+        <nav class="navbar">
+            <button class="back-btn" id="back-btn">&#8592; Home</button>
+
+            <div class="nav-brand">
+                <img src="aastha.jpg" alt="Aastha" class="nav-avatar">
+                <span class="nav-name">Aastha Ramola &nbsp;<small>| Roll: 2318120 | Sec: F1</small></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown" data-group="html">
+                    <button class="nav-link"><i class="fa-brands fa-html5"></i> HTML ▾</button>
+                    <ul class="dropdown">
+                        <li data-target="html programs/Q1.HTML">Q1: Text Formatting Tags</li>
+                        <li data-target="html programs/Q2.HTML">Q2: Star Pattern</li>
+                        <li data-target="html programs/Q3.HTML">Q3: Course-wise Subjects</li>
+                        <li data-target="html programs/Q4.HTML">Q4: Mobile Connections Table</li>
+                        <li data-target="html programs/Q5.HTML">Q5: Map with Hot Spots</li>
+                        <li data-target="html programs/Q6.HTML">Q6: Registration Form</li>
+                        <li data-target="html programs/Q7.html">Q7: Hotel Customer Profile</li>
+                        <li data-target="html programs/Q8.HTML">Q8: HTML Semantic Tag</li>
+                        <li data-target="html programs/Q9.html">Q9: HTML List</li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown" data-group="css">
+                    <button class="nav-link"><i class="fa-brands fa-css3-alt"></i> CSS ▾</button>
+                    <ul class="dropdown">
+                        <li data-target="css programs/Q1.html">Q1: Hyperlink Styling</li>
+                        <li data-target="css programs/Q2.html">Q2: CSS3 Shadow</li>
+                        <li data-target="css programs/Q3.html">Q3: Rounded Corners</li>
+                        <li data-target="css programs/Q4.html">Q4: Newspaper Layout</li>
+                        <li data-target="css programs/Q5.html">Q5: CSS Transition</li>
+                        <li data-target="css programs/Q6.html">Q6: Fixed Background Image</li>
+                        <li data-target="css programs/Q7.html">Q7: Background Repeat</li>
+                        <li data-target="css programs/Q8.html">Q8: CSS Positioning</li>
+                        <li data-target="css programs/Q9.html">Q9: Web Page using CSS</li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown" data-group="js">
+                    <button class="nav-link"><i class="fa-brands fa-js"></i> JavaScript ▾</button>
+                    <ul class="dropdown">
+                        <li data-target="js programs/Q1.html">Q1: Validate Credit Card</li>
+                        <li data-target="js programs/Q2.html">Q2: Validation Form</li>
+                        <li data-target="js programs/Q3.html">Q3: Country &amp; Capital Match</li>
+                        <li data-target="js programs/Q4.html">Q4: Simple Calculator</li>
+                        <li data-target="js programs/Q5.html">Q5: Self Modifying Page</li>
+                        <li data-target="js programs/Q6.html">Q6: Running Clock</li>
+                        <li data-target="js programs/Q7.html">Q7: Birthdate Finder</li>
+                        <li data-target="js programs/Q8.HTML">Q8: Phone Number Parser</li>
+                        <li data-target="js programs/Q9.HTML">Q9: JS Functions</li>
+                        <li data-target="js programs/Q10.HTML">Q10: Case Converter</li>
+                        <li data-target="js programs/Q11.HTML">Q11: Maruti Car Survey</li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown" data-group="php">
+                    <button class="nav-link"><i class="fa-brands fa-php"></i> PHP ▾</button>
+                    <ul class="dropdown">
+                        <li data-target="php programs/Q1.html">Q1: Session Management</li>
+                        <li data-target="php programs/Q2.html">Q2: Cookie Set &amp; Retrieve</li>
+                        <li data-target="php programs/Q3.html">Q3: Page View Counter</li>
+                        <li data-target="php programs/Q4.html">Q4: Last Visit Tracker</li>
+                        <li data-target="php programs/Q5.html">Q5: Book DB Insert &amp; Search</li>
+                        <li data-target="php programs/Q6.html">Q6: Login Authentication</li>
+                        <li data-target="php programs/Q7.html">Q7: Employee Records</li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown" data-group="react">
+                    <button class="nav-link"><i class="fa-brands fa-react"></i> React ▾</button>
+                    <ul class="dropdown">
+                        <li data-target="react program/Q1.html">Q1: Greeting Component</li>
+                        <li data-target="react program/Q2.html">Q2: Class Counter</li>
+                        <li data-target="react program/Q3.html">Q3: Functional Counter</li>
+                        <li data-target="react program/Q4.html">Q4: Live Clock</li>
+                        <li data-target="react program/Q5.html">Q5: Controlled Form</li>
+                        <li data-target="react program/Q6.html">Q6: Simple Router</li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="content-area">
+            <div class="topbar">
+                <h1 id="current-question-title">—</h1>
+            </div>
+            <div class="workspace">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="output">▶ Output</button>
+                    <button class="tab-btn" data-tab="source">{ } Source Code</button>
+                </div>
+                <div class="tab-content active" id="output-pane">
+                    <iframe id="output-frame" src="" title="Output Preview"></iframe>
+                </div>
+                <div class="tab-content" id="source-pane">
+                    <div class="code-wrapper">
+                        <button class="copy-btn" id="copy-btn" title="Copy Code">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                        <pre><code class="language-html" id="code-content">Loading source code...</code></pre>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

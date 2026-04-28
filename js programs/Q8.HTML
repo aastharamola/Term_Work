@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Phone Number Parser</title>
+
+    <script>
+        function parsePhone() {
+
+            let phone = document.getElementById("phoneInput").value;
+
+            let part1 = phone.split(")");
+
+            let areaCode = part1[0].split("(")[1];
+
+            let part2 = part1[1].split("-");
+
+            let firstThree = part2[0];
+
+            let lastFour = part2[1];
+
+            let sevenDigit = firstThree + "-" + lastFour;
+
+            document.getElementById("areaCode").value = areaCode;
+
+            document.getElementById("phoneNumber").value = sevenDigit;
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h3>Phone Number Parser</h3>
+
+    <label>Enter Phone Number:</label><br>
+    <input type="text" id="phoneInput" placeholder="(555)555-5555"><br><br>
+
+    <button onclick="parsePhone()">Extract</button><br><br>
+
+    <label>Area Code:</label><br>
+    <input type="text" id="areaCode"><br><br>
+
+    <label>Seven Digit Phone Number:</label><br>
+    <input type="text" id="phoneNumber">
+
+</body>
+
+</html>

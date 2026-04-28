@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q4: PHP Last Visit Cookie</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; color: #222; padding: 20px; margin: 0; }
+    h1 { font-size: 1.3rem; margin-bottom: 6px; color: #333; }
+    p { font-size: 0.9rem; color: #555; margin-bottom: 14px; }
+    .btn { display: inline-block; background: #333; color: #fff; text-decoration: none; padding: 7px 16px; border-radius: 6px; font-size: 0.85rem; margin-bottom: 14px; }
+    .btn:hover { background: #555; }
+    .code-block { background: #fff; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; margin-top: 12px; }
+    .code-header { background: #eee; padding: 5px 12px; font-size: 0.78rem; color: #666; display: flex; justify-content: space-between; border-bottom: 1px solid #ddd; }
+    pre { padding: 12px; font-size: 0.82rem; color: #222; overflow-x: auto; line-height: 1.6; white-space: pre-wrap; margin: 0; }
+    .note { background: #fff8e1; border-left: 3px solid #f59e0b; padding: 8px 12px; border-radius: 0 6px 6px 0; font-size: 0.82rem; color: #7a5c00; margin-top: 12px; }
+  </style>
+</head>
+<body>
+
+  <h1>Q4: Last Visit Tracker using Cookie</h1>
+  <p>Stores the user's last visit timestamp in a cookie (IST timezone). On first visit shows "first time visitor"; on subsequent visits shows the last visit date-time. Cookie expires after 30 days.</p>
+
+  <a class="btn" href="http://localhost/php%20program/Q4.php" target="_blank">▶ Run on XAMPP</a>
+
+  <div class="code-block">
+    <div class="code-header"><span>Q4.php</span><span>PHP</span></div>
+    <pre>&lt;?php
+date_default_timezone_set("Asia/Kolkata");
+$cookie_name   = "last_visit";
+$cookie_value  = date("Y-m-d H:i:s");
+$cookie_expiry = time() + 60 * 60 * 24 * 30;
+$cookie_path   = "/";
+
+if(isset($_COOKIE[$cookie_name])) {
+    echo "You have last visited on: " . $_COOKIE[$cookie_name];
+    setcookie($cookie_name, $cookie_value, $cookie_expiry, $cookie_path);
+} else {
+    echo "You have visited for the first time!";
+    setcookie($cookie_name, $cookie_value, $cookie_expiry, $cookie_path);
+}
+?&gt;</pre>
+  </div>
+
+  <div class="note">⚠ Requires XAMPP Apache. Visit once → refresh to see the last-visit timestamp appear.</div>
+
+</body>
+</html>

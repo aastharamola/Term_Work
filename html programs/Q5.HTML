@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Map with Hot Spots</title>
+</head>
+<body>
+        <h3>Image Map with Hot Spots</h3>
+        <p><b>Instructions:</b> Click on any region in the image below to see information</p>
+        <br>
+
+        <img src="indiamap.png" 
+             alt="Interactive Map" 
+             usemap="#demomap"
+             width="800"
+             height="600">
+        
+        <map name="demomap">
+            <area shape="circle" coords="350,250,20" alt="Delhi" title="Delhi - Click to see details" href="#delhi">
+            
+            <area shape="circle" coords="200,350,20" alt="Maharashtra" title="Maharashtra - Click to see details" href="#maharashtra">
+            
+            <area shape="circle" coords="350,150,20" alt="Uttarakhand" title="Uttarakhand - Click to see details" href="#uttarakhand">
+        </map>
+        
+        <br><br>
+
+        <a name="delhi"></a>
+        <h3>Delhi</h3>
+        <p><b>Capital City:</b> National Capital Region | <b>Population:</b> 16+ Million | <b>Known For:</b> Government, History, Monuments</p>
+        <hr>
+
+        <a name="maharashtra"></a>
+        <h3>Maharashtra</h3>
+        <p><b>State:</b> Western India | <b>Capital:</b> Mumbai | <b>Known For:</b> Bollywood, Finance, Beaches, Culture</p>
+        <hr>
+
+        <a name="uttarakhand"></a>
+        <h3>Uttarakhand</h3>
+        <p><b>State:</b> Northern India | <b>Capital:</b> Dehradun | <b>Known For:</b> Mountains, Tourism, Adventure Sports, Pilgrimage</p>
+        <hr>
+
+</body>
+</html>

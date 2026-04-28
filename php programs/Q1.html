@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q1: PHP Session Management</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; color: #222; padding: 20px; margin: 0; }
+    h1 { font-size: 1.3rem; margin-bottom: 6px; color: #333; }
+    p { font-size: 0.9rem; color: #555; margin-bottom: 14px; }
+    .flow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .step { background: #fff; border: 1px solid #ccc; border-radius: 6px; padding: 5px 12px; font-size: 0.82rem; color: #444; }
+    .btn { display: inline-block; background: #333; color: #fff; text-decoration: none; padding: 7px 16px; border-radius: 6px; font-size: 0.85rem; margin-bottom: 14px; }
+    .btn:hover { background: #555; }
+    .code-block { background: #fff; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; margin-top: 12px; }
+    .code-header { background: #eee; padding: 5px 12px; font-size: 0.78rem; color: #666; display: flex; justify-content: space-between; border-bottom: 1px solid #ddd; }
+    pre { padding: 12px; font-size: 0.82rem; color: #222; overflow-x: auto; line-height: 1.6; white-space: pre-wrap; margin: 0; }
+    .note { background: #fff8e1; border-left: 3px solid #f59e0b; padding: 8px 12px; border-radius: 0 6px 6px 0; font-size: 0.82rem; color: #7a5c00; margin-top: 12px; }
+  </style>
+</head>
+<body>
+
+  <h1>Q1: Session Management – Login / Dashboard / Logout</h1>
+  <p>Demonstrates PHP <code>$_SESSION</code>: creates a session on login, reads session data on the dashboard, and destroys it on logout.</p>
+
+  <div class="flow">
+    <div class="step">Q1_LOGIN.PHP — start session</div>
+    <div class="step">Q1_DASHBOARD.PHP — read session</div>
+    <div class="step">Q1_LOGOUT.PHP — destroy session</div>
+  </div>
+
+  <a class="btn" href="http://localhost/php%20program/Q1_LOGIN.PHP" target="_blank">▶ Run on XAMPP</a>
+
+  <div class="code-block">
+    <div class="code-header"><span>Q1_LOGIN.PHP</span><span>PHP</span></div>
+    <pre>&lt;?php
+session_start();
+
+$_SESSION["username"] = "Aastha";
+$_SESSION["email"]    = "aastha@gmail.com";
+
+echo "Session created successfully.&lt;br&gt;";
+echo "&lt;a href='Q1_dashboard.php'&gt;Go to Dashboard&lt;/a&gt;";
+?&gt;</pre>
+  </div>
+
+  <div class="code-block">
+    <div class="code-header"><span>Q1_DASHBOARD.PHP</span><span>PHP</span></div>
+    <pre>&lt;?php
+session_start();
+
+if(isset($_SESSION["username"])) {
+    echo "Welcome " . $_SESSION["username"] . "&lt;br&gt;";
+    echo "Email: "  . $_SESSION["email"]    . "&lt;br&gt;";
+    echo "&lt;a href='Q1_logout.php'&gt;Logout&lt;/a&gt;";
+} else {
+    echo "Session not found. Please login first.";
+}
+?&gt;</pre>
+  </div>
+
+  <div class="code-block">
+    <div class="code-header"><span>Q1_LOGOUT.PHP</span><span>PHP</span></div>
+    <pre>&lt;?php
+session_start();
+session_unset();
+session_destroy();
+
+echo "You have been logged out.&lt;br&gt;";
+echo "&lt;a href='Q1_login.php'&gt;Login Again&lt;/a&gt;";
+?&gt;</pre>
+  </div>
+
+  <div class="note">⚠ Requires XAMPP Apache to be running. Click the button above to open in browser.</div>
+
+</body>
+</html>

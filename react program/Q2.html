@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q2: React Class Component Counter</title>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f9f9f9; }
+    h1 { color: #333; }
+    button { margin: 0.3rem; padding: 0.5rem 1.2rem; font-size: 1rem; cursor: pointer; border-radius: 5px; border: 1px solid #aaa; }
+    button:hover { background: #e0e0e0; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    class Counter extends React.Component {
+      constructor() {
+        super();
+        this.state = { count: 0 };
+      }
+
+      increment = () => {
+        this.setState({ count: this.state.count + 1 });
+      };
+
+      decrement = () => {
+        this.setState({ count: this.state.count - 1 });
+      };
+
+      render() {
+        return (
+          <>
+            <h1>Counter: {this.state.count}</h1>
+            <button onClick={this.increment}>Increment</button>
+            <button onClick={this.decrement}>Decrement</button>
+          </>
+        );
+      }
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<Counter />);
+  </script>
+</body>
+</html>

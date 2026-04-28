@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Self Modifying Page</title>
+</head>
+
+<body>
+
+<h2 id="text">My Self Modifying Page</h2>
+
+<script>
+    function changeTextColor() {
+
+        var textElement = document.getElementById("text");
+        var currentColor = textElement.style.color;
+
+        if (currentColor === "red") {
+            textElement.style.color = "blue";
+        } else {
+            textElement.style.color = "red";
+        }
+    }
+
+    setInterval(changeTextColor, 2000);
+    changeTextColor();
+
+</script>
+
+</body>
+</html>

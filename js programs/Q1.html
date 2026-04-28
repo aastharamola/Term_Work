@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validate Credit Card</title>
+
+    <script>
+        function validateCard() {
+
+        var card = document.getElementById("cardNumber").value;
+
+            var length = card.length;
+            var prefix1 = card.substring(0, 1);
+            var prefix2 = card.substring(0, 2);
+            var cardType = "Unknown";
+
+            if (length === 16 && prefix2 >= '51' && prefix2 <= '55') {
+                cardType = "MasterCard";
+            }
+
+            else if ((length === 13 || length === 16) && prefix1 === "4") {
+                cardType = "Visa";
+            }
+
+            else if (length === 15 && (prefix2 === '34' || prefix2 === '37')) {
+                cardType = "American Express";
+            }
+            document.getElementById("result").innerText = "Card Type: " + cardType;
+        }
+    </script>
+
+    <body>
+
+        Credit Card Number:
+        <input type="text" id="cardNumber" value=""><br>
+
+        <button onclick="validateCard()">Validate</button><br>
+
+        <p id="result"></p>
+
+    </body>
+
+</head>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Page using CSS</title>
+
+    <style>
+        body{
+            background-color: white;
+            margin:0;
+            padding:0;
+            font-family: "Times New Roman";
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .welcome{
+            background-image: url("ex1.png");
+            background-repeat: no-repeat;
+            color: yellow;
+            font-family: "Segoe Script", cursive;
+            z-index: 2;
+            position: relative;
+        }
+
+        .register{
+            text-align:center;
+            margin:20px;
+            font-size:18px;
+        }
+
+        .register a:link {
+            color: blue;
+        }
+
+        .register a:visited {
+            color: purple;
+        }
+
+        .register a:hover {
+            color: red;
+            text-decoration: none;
+        }
+
+        .register a:active {
+            color: green;
+        }
+
+        .image{
+            position: absolute;   
+            left: 20px;         
+            top: 50px;         
+            z-index: 1;
+        }
+
+        .layer-container{
+            margin-top:80px;
+            text-align:center;
+        }
+
+        .layer1{
+            font-size:50px;
+            color:blue;
+            text-decoration:underline;
+        }
+
+        .layer2{
+            font-size:80px;
+            color:red;
+            text-decoration:underline;
+            margin-top:-55px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Web Page using CSS</h1>
+
+    <div class="welcome">
+        Welcome to Web page using CSS where CSS means Cascading Style Sheets.
+        Using CSS we can apply the common styles to different tags and also
+        different styles to same tag i.e. repeated more than once in the html file
+    </div>
+
+    <div class="register">
+        <a href="#">Register</a>
+    </div>
+
+    <div class="image">
+        <img src="image1.png">
+        <br><br>
+        <img src="image1.png">
+    </div>
+
+    <div class="layer-container">
+        <div class="layer1">LAYER 1</div>
+        <div class="layer2">LAYER 2</div>
+    </div>
+
+    <div class="layer-container">
+        <div class="layer1">LAYER 1</div>
+        <div class="layer2">LAYER 2</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q6: React Simple Router</title>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f9f9f9; }
+    nav { margin-bottom: 1rem; }
+    button { margin: 0.2rem; padding: 0.4rem 1rem; font-size: 1rem; cursor: pointer; border-radius: 5px; border: 1px solid #aaa; }
+    button:hover { background: #e0e0e0; }
+    h2 { color: #333; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    function Home() {
+      return <h2>Home Page</h2>;
+    }
+
+    function About() {
+      return <h2>About Page</h2>;
+    }
+
+    function Contact() {
+      return <h2>Contact Page</h2>;
+    }
+
+    function Q6() {
+      const [page, setPage] = React.useState("home");
+
+      return (
+        <>
+          <nav>
+            <button onClick={() => setPage("home")}>Home</button> |{" "}
+            <button onClick={() => setPage("about")}>About</button> |{" "}
+            <button onClick={() => setPage("contact")}>Contact</button>
+          </nav>
+
+          {page === "home" && <Home />}
+          {page === "about" && <About />}
+          {page === "contact" && <Contact />}
+        </>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<Q6 />);
+  </script>
+</body>
+</html>

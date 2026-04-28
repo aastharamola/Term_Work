@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HTML Semantic Tag</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML SEMANTIC TAG</h1>
+    </header>
+
+    <nav>
+        <a href="#video">Video</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#bdi">BDI</a> |
+        <a href="#iframe">Iframe</a> |
+        <a href="#embed">Embed</a> |
+        <a href="#datalist">Datalist</a>
+    </nav>
+
+    <article>
+        <h2>Examples</h2>
+
+        <section id="video">
+            <h3>Video</h3>
+            <video controls width="400">
+                <source src="movie.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="audio">
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+            </audio>
+        </section>
+
+        <section id="bdi">
+            <h3>BDI</h3>
+            <p>User <bdi>مرحبا</bdi> has logged in</p>
+        </section>
+
+        <section id="iframe">
+            <h3>Iframe</h3>
+            <iframe src="extra.html" width="600" height="300"></iframe>
+        </section>
+
+        <section id="embed">
+            <h3>Embed</h3>
+            <embed src="Lab_Manual.pdf" width="600" height="300" type="text/html">
+        </section>
+
+        <section id="datalist">
+            <h3>Datalist</h3>
+
+            <section id="datalist">
+               <h3>Datalist</h3>
+
+                Choose Your Browser:
+                <input list="browsers" id="browser"
+                     oninput="result.value = browser.value">
+
+                <datalist id="browsers">
+                     <option value="Chrome">
+                     <option value="Firefox">
+                     <option value="Edge">
+                </datalist>
+
+            <br><br>
+
+             Selected Browser:
+             <output name="result" id="result"></output>
+
+</section>
+    </article>
+
+    <footer>
+        <p>&copy; 2026 HTML Semantic Tags Demo</p>
+    </footer>
+
+</body>
+</html>

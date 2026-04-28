@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions Demo</title>
+
+    <script>
+        function findVowel() {
+            let str = document.getElementById("stringInput").value;
+            let vowels = "aeiouAEIOU";
+            let position = -1;
+
+            for (let i = 0; i < str.length; i++) {
+                if (vowels.indexOf(str[i]) !== -1) {
+                    position = i;
+                    break;
+                }
+            }
+
+            if (position === -1)
+                document.getElementById("vowelOutput").value = "No vowel found";
+            else
+                document.getElementById("vowelOutput").value = position;
+        }
+
+        function reverseNumber() {
+            let num = document.getElementById("numberInput").value;
+            let reversed = num.split("").reverse().join("");
+
+            document.getElementById("reverseOutput").value = reversed;
+        }
+    </script>
+
+</head>
+
+<body>
+
+<h2>JavaScript Function Demonstration</h2>
+
+<h3>a) Find Position of Left-most Vowel</h3>
+
+Enter a String:<br>
+<input type="text" id="stringInput">
+<button onclick="findVowel()">Find Vowel Position</button>
+
+<br><br>
+
+Output:<br>
+<input type="text" id="vowelOutput">
+
+<hr>
+
+<h3>b) Reverse Digits of a Number</h3>
+
+Enter a Number:<br>
+<input type="text" id="numberInput">
+<button onclick="reverseNumber()">Reverse Number</button>
+
+<br><br>
+
+Output:<br>
+<input type="text" id="reverseOutput">
+
+</body>
+</html>

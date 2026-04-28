@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transition</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: blue;
+            text-align: center;
+            line-height: 100px;
+            margin: 50px;
+            transition: background-color 2s, width 2s, height 2s,transform 2s;
+        }
+
+        .box:hover {
+            background-color: green;
+            width: 300px;
+            height: 150px;
+            transform: rotate(360deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        Hover Me
+    </div>
+
+</body>
+</html>

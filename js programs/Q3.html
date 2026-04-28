@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Country and Capital Match</title>
+</head>
+<body>
+
+    <h2>Country and Capital Matching</h2>
+
+    <label for="country">Select Country:</label>
+    <select id="country">
+        <option value="">  </option>
+        <option value="France">France</option>
+        <option value="Japan">Japan</option>
+        <option value="India">India</option>
+    </select>
+
+    <label for="capital">Select Capital:</label>
+    <select id="capital">
+        <option value="">  </option>
+        <option value="Paris">Paris</option>
+        <option value="Tokyo">Tokyo</option>
+        <option value="New Delhi">New Delhi</option>
+    </select>
+
+    <button onclick="checkAnswer()">Check Answer</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        const countryCapital = {
+            "France": "Paris",
+            "Japan": "Tokyo",
+            "India": "New Delhi"
+        };
+
+        function checkAnswer() {
+            const selectedCountry = document.getElementById("country").value;
+            const selectedCapital = document.getElementById("capital").value;
+            const result = document.getElementById("result");
+
+            if (!selectedCountry || !selectedCapital) {
+                result.innerHTML = "Please select both country & capital.";
+                return;
+            }
+
+            if (countryCapital[selectedCountry] === selectedCapital) {
+                result.innerHTML = "Correct answer!";
+            } 
+            
+            else {
+                result.innerHTML = "Incorrect! The correct capital of " 
+                    + selectedCountry + " is " 
+                    + countryCapital[selectedCountry] + ".";
+            }
+        }
+
+    </script>
+
+</body>
+</html>

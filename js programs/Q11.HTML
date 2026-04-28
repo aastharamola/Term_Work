@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Maruti Car Survey</title>
+
+    <script>
+        function submitSurvey() {
+
+            let city = document.getElementById("city").value;
+            let model = document.getElementById("model").value;
+
+            let cellId = city + "-" + model;
+
+            let cell = document.getElementById(cellId);
+
+            let count = parseInt(cell.innerHTML);
+            cell.innerHTML = count + 1;
+        }
+    </script>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h2>Maruti Car Ownership Survey</h2>
+
+<label>City:</label>
+<select id="city">
+    <option value="Delhi">Delhi</option>
+    <option value="Mumbai">Mumbai</option>
+    <option value="Chennai">Chennai</option>
+    <option value="Kolkata">Kolkata</option>
+</select>
+
+<label>Car Model:</label>
+<select id="model">
+    <option value="K10">Maruti-K10</option>
+    <option value="Zen">Zen-Astelo</option>
+    <option value="Wagnor">Wagnor</option>
+    <option value="SX4">Maruti-SX4</option>
+</select>
+
+<button onclick="submitSurvey()">Submit</button>
+
+<br><br>
+
+<h3>Survey Report</h3>
+
+<table>
+
+<tr>
+    <th>City</th>
+    <th>Maruti-K10</th>
+    <th>Zen-Astelo</th>
+    <th>Wagnor</th>
+    <th>Maruti-SX4</th>
+</tr>
+
+<tr>
+    <td>Delhi</td>
+    <td id="Delhi-K10">0</td>
+    <td id="Delhi-Zen">0</td>
+    <td id="Delhi-Wagnor">0</td>
+    <td id="Delhi-SX4">0</td>
+</tr>
+
+<tr>
+    <td>Mumbai</td>
+    <td id="Mumbai-K10">0</td>
+    <td id="Mumbai-Zen">0</td>
+    <td id="Mumbai-Wagnor">0</td>
+    <td id="Mumbai-SX4">0</td>
+</tr>
+
+<tr>
+    <td>Chennai</td>
+    <td id="Chennai-K10">0</td>
+    <td id="Chennai-Zen">0</td>
+    <td id="Chennai-Wagnor">0</td>
+    <td id="Chennai-SX4">0</td>
+</tr>
+
+<tr>
+    <td>Kolkata</td>
+    <td id="Kolkata-K10">0</td>
+    <td id="Kolkata-Zen">0</td>
+    <td id="Kolkata-Wagnor">0</td>
+    <td id="Kolkata-SX4">0</td>
+</tr>
+
+</table>
+
+</body>
+</html>

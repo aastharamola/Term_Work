@@ -1,0 +1,4 @@
+xampp/
+.git/
+node_modules/
+*.log

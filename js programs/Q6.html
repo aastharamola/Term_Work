@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Running Clock</title>
+</head>
+
+<body>
+    <h1>Running Clock</h1>
+    <p>Current Time: <span id="clock">00:00:00</span></p>
+    
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = hours + ':' + minutes + ':' + seconds;
+        }
+        
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>
