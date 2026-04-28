@@ -2,11 +2,7 @@
 
 ## Demo
 
-
-
-https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_VIDEO_ID
-
-> **To add your video:** Upload `demo.mp4` to this GitHub repo → Issues tab → drag & drop the video → copy the generated link and replace the line above.
+https://github.com/user-attachments/assets/77317c7e-43c5-4b46-82a3-c354e357730d
 
 ---
 
